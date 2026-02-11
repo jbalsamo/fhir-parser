@@ -1,0 +1,31 @@
+{
+  "name": "emr-mock-generator",
+  "version": "1.0.0",
+  "description": "Mock EMR patient data generator for testing healthcare applications",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "generate": "npm run build && npm start"
+  },
+  "keywords": [
+    "emr",
+    "healthcare",
+    "mock",
+    "testing",
+    "fhir",
+    "patient-data"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^8.3.1"
+  }
+}
